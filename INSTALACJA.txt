@@ -1,1 +1,2 @@
-WordGo 1.1.1. Wykonaj kopię zapasową. Wgraj wszystkie pliki do istniejącego repozytorium. Rozpoczęta lekcja zostanie przebudowana od początku; zapisane XP i historia pozostają. Hasła bez samodzielnego tłumaczenia pozostają w słowniku, nie w ćwiczeniach.
+WordGo 1.1.2
+Wgraj wszystkie pliki do istniejącego repozytorium. Pierwsze uruchomienie tej wersji jednorazowo zeruje postępy, zachowuje ustawienia i własne słowa. Nie importuj starej kopii, jeśli chcesz zacząć od zera.
