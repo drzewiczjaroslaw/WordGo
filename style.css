@@ -4,3 +4,23 @@
 .inlesson{min-height:calc(100dvh - 75px);display:flex;flex-direction:column}.exitrow{margin-top:auto;padding-top:20px;text-align:center}.exitrow button{font-size:13px;color:var(--muted);padding:8px 14px}.danger{color:#e05252;border:1px solid #e05252}.tile.correct,.tile.wrong{opacity:1}
 
 #answer input.typo{border:2px solid #EAB54A;background:#EAB54A18}.typoText{color:#EAB54A}#answer input.correct,#answer input.wrong{opacity:1}.exitrow{position:sticky;bottom:76px;background:var(--bg);padding-bottom:8px}
+/* Compact lesson layout: header and navigation occupy their own rows. */
+body.lesson-active{height:100dvh;display:flex;flex-direction:column;overflow:hidden}
+body.lesson-active header{position:static;flex:none;padding:8px 16px;min-height:48px}
+body.lesson-active header img{width:32px}body.lesson-active header b{font-size:23px}
+body.lesson-active nav{position:static;flex:none;padding-top:4px;padding-bottom:calc(4px + env(safe-area-inset-bottom))}
+main.inlesson{flex:1;min-height:0;width:100%;margin:0 auto;padding:6px 16px 8px;gap:6px;overflow-y:auto;overscroll-behavior:contain}
+.inlesson>h1{font-size:21px;margin:2px 0 4px;line-height:1.2;flex:none}
+.inlesson>.row{flex:none}.inlesson>.row>button{min-height:36px;padding:4px 12px}
+.inlesson .pairgrid{column-gap:24px;row-gap:0;flex:1;min-height:0;max-height:390px}
+.inlesson .column{gap:6px;grid-auto-rows:minmax(0,1fr);min-height:0}
+.inlesson .tile{min-height:0;padding:5px 7px;font-size:clamp(13px,3.8vw,17px);line-height:1.15;overflow:auto}
+.inlesson>.column{margin-top:0!important;flex:1;max-height:320px}
+.inlesson .wide{margin:0;min-height:40px;padding:7px 12px;flex:none}
+.inlesson .feedback{min-height:0;margin:0;font-size:13px;line-height:1.25;max-height:64px;overflow:auto;flex:none}
+.inlesson .feedback:empty{display:none}
+.inlesson .exitrow{position:static;margin-top:auto;padding:2px 0 0;background:none;flex:none}
+.inlesson .exitrow button{min-height:32px;padding:5px 12px;font-size:12px}
+.inlesson .speakcard{margin:0;padding:10px;min-height:44px;flex:none}
+.inlesson #answer{display:grid;gap:6px;flex:none}.inlesson #answer input{padding:9px 12px}
+@media(max-height:570px){main.inlesson{gap:4px;padding-top:3px;padding-bottom:4px}.inlesson .column{gap:4px}.inlesson>h1{font-size:18px}.inlesson .wide{min-height:34px}.inlesson .exitrow button{min-height:28px}body.lesson-active header{padding:4px 12px;min-height:38px}body.lesson-active nav button{gap:1px;padding:2px 0;min-height:36px}body.lesson-active nav svg{width:19px;height:19px}}
